@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filipino Life Lessons AI Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Filipino Life Lessons AI Studio</h1>
+  <nav>
+    <button data-tab="gawa">Gumawa</button>
+    <button data-tab="library">Mga Kuwento</button>
+  </nav>
+</header>
+<main>
+  <section id="gawa">
+    <h2>1. Ilarawan ang kuwento</h2>
+    <label>Aral o paksa<input id="aral" placeholder="Hal. Pagpapahalaga sa magulang"></label>
+    <label>Haba ng video (segundo)<input id="haba" type="number" min="30" max="60" value="45"></label>
+    <button id="gawinRequest" class="main">Gawin ang request</button>
+    <h2>2. Kopyahin sa libreng AI chat</h2>
+    <textarea id="request" rows="6" readonly></textarea>
+    <button id="kopyaRequest">Kopyahin ang request</button>
+    <h2>3. I-paste ang sagot ng AI</h2>
+    <textarea id="sagot" rows="6"></textarea>
+    <button id="buuin" class="main">Buuin ang proyekto</button>
+    <button id="halimbawa">Subukan ang halimbawa</button>
+  </section>
+  <section id="library">
+    <h2>Mga naka-save na kuwento</h2>
+    <label class="file">I-load ang JSON backup<input id="load" type="file" accept=".json"></label>
+    <ul id="listahan"></ul>
+  </section>
+  <section id="proyekto">
+    <div id="tools"></div>
+    <div id="laman"></div>
+  </section>
+</main>
+<p id="status" role="status"></p>
+<script src="prompts.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
